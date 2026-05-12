@@ -1,0 +1,137 @@
+#movies,
+#movie{
+width: 100%;
+
+}
+
+
+
+
+#searchText{
+    font-size: 1rem;
+    padding: 12px;
+}
+
+
+
+.movie-logo{
+    font-size: clamp(1.4rem, 4vw, 2rem);  
+      font-weight: bold;
+
+    color: white;
+
+    -webkit-text-stroke: 1px red;
+
+    letter-spacing: 2px;
+
+    transition: 0.3s;
+}
+
+.movie-logo:hover{
+    color: red;
+    -webkit-text-stroke: 1px white;
+}
+
+
+
+
+
+
+
+.plot-card{
+    background: #181818;
+    border-left: 5px solid red;
+}
+
+
+
+
+.movie-card{
+    border: none;
+    border-radius: 15px;
+    overflow: hidden;
+    transition: 0.3s;
+    background: #1a1a1a;
+}
+
+.movie-card:hover{
+    transform: translateY(-8px);
+}
+
+.movie-img{
+    width: 100%;
+    height: 400px;
+
+    /* THIS prevents ugly cutting */
+    object-fit: contain;
+
+    background: black;
+    padding: 10px;
+}
+
+.card-body{
+    padding: 20px;
+}
+
+.card-title{
+    min-height: 60px;
+    margin-bottom: 20px;
+}
+
+#movies{
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.movie-column{
+    width: 20%;
+    padding: 12px;
+}
+
+@media(max-width: 1200px){
+    .movie-column{
+        width: 25%;
+    }
+}
+
+@media(max-width: 992px){
+    .movie-column{
+        width: 33.33%;
+    }
+}
+
+@media(max-width: 768px){
+    .movie-column{
+        width: 50%;
+    }
+}
+
+@media(max-width: 576px){
+  
+    .movie-column{
+        width: 100%;
+        padding: 8px;
+    }
+
+    .movie-img{
+        height: 300px;
+    }
+
+    .card-body{
+        padding: 15px;
+    }
+
+    .card-title{
+        font-size: 1rem;
+        min-height: auto;
+    }
+
+    .btn{
+        font-size: 0.9rem;
+    }
+}
+
+#searchText{
+    font-size: 1rem;
+    padding: 12px;
+}
